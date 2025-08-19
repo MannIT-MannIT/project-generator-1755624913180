@@ -1,0 +1,56 @@
+/* App.css for React + Ant Design Admin Panel */
+
+/* Brand/logo styling */
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 16px 0;
+  text-align: center;
+  color: #fff;
+  background: #001529;
+}
+
+/* Layout tweaks */
+.ant-layout {
+  min-height: 100vh;
+}
+
+/* Sidebar menu selected item highlight */
+.ant-menu-item-selected {
+  background-color: #1890ff !important;
+  color: #fff !important;
+}
+
+/* Content area */
+.ant-layout-content {
+  background: #f0f2f5;
+  padding: 24px;
+  min-height: 360px;
+}
+
+/* Breadcrumb */
+.ant-breadcrumb {
+  margin-bottom: 16px;
+}
+
+/* Card spacing */
+.ant-card {
+  margin-bottom: 24px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .logo {
+    font-size: 1.2rem;
+    padding: 12px 0;
+  }
+  .ant-layout-content {
+    padding: 12px;
+  }
+}
+
+/* Optional: Table row hover effect */
+.ant-table-tbody > tr:hover > td {
+  background: #e6f7ff;
+}
